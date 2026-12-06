@@ -1,0 +1,21 @@
+{
+  "name": "Respuestas · Form-Intermedio · Vane Medina",
+  "short_name": "Form-Intermedio",
+  "description": "Respuestas del Form-Intermedio de Vane Medina",
+  "background_color": "#2a3b19",
+  "theme_color": "#2a3b19",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/V.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/V.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Respuestas · Form-Objetivos FIT · Vane Medina",
+  "short_name": "Objetivos FIT",
+  "description": "Respuestas del Form-Objetivos FIT de Vane Medina",
+  "background_color": "#2a3b19",
+  "theme_color": "#2a3b19",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/V.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/V.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
