@@ -1,0 +1,21 @@
+{
+  "name": "Links Internos · Vane Medina",
+  "short_name": "Links Vane",
+  "description": "Links internos de Vane Medina (uso interno)",
+  "background_color": "#53624B",
+  "theme_color": "#53624B",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/favicon_vane.png?v=5",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/favicon_vane.png?v=5",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
