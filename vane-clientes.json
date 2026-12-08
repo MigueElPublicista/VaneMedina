@@ -1,0 +1,21 @@
+{
+  "name": "Form-Mis Clientes · Vane Medina",
+  "short_name": "Mis Clientes",
+  "description": "Clientes de Vane Medina: datos e historial",
+  "background_color": "#2a3b19",
+  "theme_color": "#2a3b19",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/favicon_vane.png?v=5",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/favicon_vane.png?v=5",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
