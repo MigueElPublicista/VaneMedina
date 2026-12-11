@@ -1,0 +1,21 @@
+{
+  "name": "Money Tracker · Vane Medina",
+  "short_name": "Money Tracker",
+  "description": "Money Tracker de Vane Medina: gastos, presupuesto y realidad financiera",
+  "background_color": "#2a3b19",
+  "theme_color": "#2a3b19",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/favicon_vane.png?v=5",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/VaneMedina/main/favicon_vane.png?v=5",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
